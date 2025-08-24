@@ -1,0 +1,30 @@
+# Core Streamlit application
+streamlit>=1.28.0
+
+# Image processing
+Pillow>=10.0.0
+
+# AI and NLP (optional - for enhanced features)
+transformers>=4.30.0
+torch>=2.0.0
+tokenizers>=0.13.0
+
+# Data processing and utilities
+pandas>=2.0.0
+numpy>=1.24.0
+
+# File handling and utilities
+python-magic>=0.4.27
+
+# Logging and monitoring
+colorlog>=6.7.0
+
+# Development and testing (optional)
+pytest>=7.4.0
+pytest-cov>=4.1.0
+black>=23.0.0
+flake8>=6.0.0
+
+# Deployment and packaging
+setuptools>=68.0.0
+wheel>=0.41.0
