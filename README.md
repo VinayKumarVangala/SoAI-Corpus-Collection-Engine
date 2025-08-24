@@ -207,7 +207,7 @@ This project is released under the [MIT License](LICENSE).
 - Advanced analytics and insights
 - Machine learning model training
 
-## ⚡ Built with ❤️ under 4 weeks by Team-XX for Viswam.AI's Open-Source Challenge
+## ⚡ Built with ❤️ for Viswam.AI's Open-Source Challenge
 
 ---
 

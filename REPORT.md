@@ -157,4 +157,4 @@ User → Streamlit UI → Backend API → DB + AI Layer → Hugging Face Space
 
 ---
 
- ⚡ Built in 4 weeks by Team-XX — Empowering AI with India’s cultural & linguistic diversity.
+ ⚡ Empowering AI with India’s cultural & linguistic diversity.
